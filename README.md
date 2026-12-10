@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%"/>
+<img src="assets/banner.svg" width="100%"/>
 
 <a href="https://github.com/gg-kano"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0D9488&center=true&vCenter=true&width=640&lines=Shipping+multilingual+RAG+assistants+to+production;Self-hosting+LLMs+on+GPU+with+vLLM;Speech+%E2%86%92+Translation+%E2%86%92+Retrieval+%E2%86%92+Answer;From+research+prototype+to+encrypted+release" alt="Typing SVG"/></a>
 
