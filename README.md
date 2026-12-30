@@ -1,52 +1,39 @@
-<div align="center">
+# Gan Yu Kang
 
-<img src="assets/banner.svg" width="100%"/>
+Senior AI Engineer at WISE AI, Kuala Lumpur. These are five things I worked on. Click any of them for more pictures.
 
-<a href="https://github.com/gg-kano"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0D9488&center=true&vCenter=true&width=640&lines=Shipping+multilingual+RAG+assistants+to+production;Self-hosting+LLMs+on+GPU+with+vLLM;Speech+%E2%86%92+Translation+%E2%86%92+Retrieval+%E2%86%92+Answer;From+research+prototype+to+encrypted+release" alt="Typing SVG"/></a>
+<br>
 
-</div>
+<a href="https://github.com/gg-kano/sinchew-newsroom"><img src="assets/news.gif" width="100%" alt="An editor ticks facts, then the draft is written and names are checked"></a>
 
-### 👨‍💻 About me
+**[Newsroom desk](https://github.com/gg-kano/sinchew-newsroom)** for Sin Chew Daily. Editors check the facts, then the AI writes the draft.
 
-- I build **AI products that run in production**: multilingual RAG chatbots, speech pipelines and LLM-powered document understanding.
-- I like owning the whole path, from model choice and evaluation to async services, GPU serving and deployment.
-- When something misbehaves, I measure it before I fix it (see the [relevance-gate story](https://github.com/gg-kano/manforce-talkbot#1-debugging-a-relevance-gate-that-let-everything-through)).
-- Currently growing my **computer vision** work: OCR and object detection.
+<br>
 
-### 🧰 Tech stack
+<a href="https://github.com/gg-kano/ekyc-document-ai"><img src="assets/ekyc.gif" width="100%" alt="A sample card is found in a photo, straightened, checked and read"></a>
 
-<p>
-<img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,docker,linux,git,react,ts&theme=light" alt="tech stack"/>
-</p>
+**[ID card checks](https://github.com/gg-kano/ekyc-document-ai)** used by MyDigitalID, Malaysia's national digital ID.
 
-| Area | Tools |
-|---|---|
-| **LLM & RAG** | vLLM · Ollama · Qwen · Gemini · Milvus · BGE rerankers · docling · prompt & guardrail design |
-| **Speech & NLP** | Whisper / faster-whisper · Meta MMS (ASR / TTS) · NLLB-200 · SEA-LION · fastText LID |
-| **Computer Vision** | PyTorch · Ultralytics YOLO · PaddleOCR |
-| **Backend & Infra** | FastAPI · asyncio · WebSocket · Docker Compose · multi-GPU · MinIO · PyArmor |
+<br>
 
-### 🚀 Featured projects
+<a href="https://github.com/gg-kano/manforce-talkbot"><img src="assets/talkbot.gif" width="100%" alt="A worker asks by voice in Malay, and the bot answers from the HR guides"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/gg-kano/manforce-talkbot"><img src="https://raw.githubusercontent.com/gg-kano/manforce-talkbot/main/assets/demo_multilingual.gif" alt="Manforce Talkbot"/></a>
-<h4><a href="https://github.com/gg-kano/manforce-talkbot">🗣️ Manforce Talkbot</a></h4>
-Multilingual (13 languages), voice-enabled RAG assistant for migrant workers, in production. 8 microservices on 3 GPUs, with a relevance gate, an intake classifier and hybrid SEA-LION / NLLB translation.
-<br/><br/>
-<code>vLLM</code> <code>Milvus</code> <code>Whisper</code> <code>FastAPI</code>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/gg-kano/career_copilot"><img src="https://raw.githubusercontent.com/gg-kano/career_copilot/master/docs/career_copilot_login.gif" alt="Career Copilot"/></a>
-<h4><a href="https://github.com/gg-kano/career_copilot">📄 Career Copilot</a></h4>
-AI resume screening: Gemini parses every resume into a structured profile, then ranks candidates on three dimensions with HR-weighted scoring and hard-requirement gates.
-<br/><br/>
-<code>Gemini</code> <code>LLM extraction</code> <code>Ranking</code>
-</td>
-</tr>
-</table>
+**[HR talkbot](https://github.com/gg-kano/manforce-talkbot)** for Manforce. Migrant workers ask about pay, leave and sickness in 7 languages, by text or voice.
 
-<div align="center">
-<img src="assets/footer.svg" width="100%"/>
-</div>
+<br>
+
+<a href="https://github.com/gg-kano/newspaper-auto-layout"><img src="assets/layout.gif" width="100%" alt="From the day's stories to a finished newspaper page"></a>
+
+**[Newspaper auto-layout](https://github.com/gg-kano/newspaper-auto-layout)**. Sets a full page inside the editor's own InDesign.
+
+<br>
+
+<a href="https://github.com/gg-kano/career_copilot"><img src="assets/career.gif" width="100%" alt="CVs ranked for a role, with the reasons behind each score"></a>
+
+**[Career Copilot](https://github.com/gg-kano/career_copilot)**. Reads CVs, ranks them, and shows HR the reason for every score.
+
+<br>
+
+The code belongs to my employer and its clients, so these pages show the work instead.
+
+[LinkedIn](https://www.linkedin.com/in/gan-yu-kang-544582243) · ykgan13@gmail.com · English, Mandarin, Malay
