@@ -29,7 +29,7 @@ I led it, from training the model to the web app.
 
 Finds an ID card in a phone photo, checks it for problems and reads the details.
 
-A team built the whole system. I worked mainly on finding the card and reading the text.
+I built the models that check the photo, find the card, look for edits and read the text.
 
 <sub>In use, thousands of checks a day</sub>
 
